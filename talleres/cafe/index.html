@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taller de Café | La Plantería</title>
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <a href="/" class="logo"><img src="/images/logo.png" alt="La Plantería Jardín-Vivero"></a>
+            <ul class="nav-links">
+                <li><a href="/">Inicio</a></li>
+                <li><a href="/#plantas">Plantas</a></li>
+                <li><a href="/#talleres">Talleres</a></li>
+                <li><a href="/#contacto">Contacto</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main class="taller-page">
+        <nav class="breadcrumb">
+            <a href="/">Inicio</a> / <a href="/#talleres">Talleres</a> / Café
+        </nav>
+
+        <section class="taller-hero">
+            <div class="taller-hero-content">
+                <h1>Taller de Café</h1>
+                <p>Sumérgete en el mundo del café de especialidad. Desde el grano hasta la taza: tostado, molido y métodos de preparación artesanal en un ambiente rodeado de plantas.</p>
+                <a href="/#contacto" class="btn btn-primary">Reservar taller</a>
+            </div>
+            <div class="taller-hero-image">
+                <span>Imagen del taller</span>
+            </div>
+        </section>
+
+        <section class="taller-details section-alt">
+            <h2>¿Qué aprenderás?</h2>
+            <ul>
+                <li>Origen y variedades del café</li>
+                <li>Proceso de tostado artesanal</li>
+                <li>Molienda según método de preparación</li>
+                <li>V60, Chemex, Aeropress y más</li>
+                <li>Catación y apreciación de sabores</li>
+            </ul>
+
+            <h2>Incluye</h2>
+            <p>Café de especialidad, materiales, degustación y guía de métodos para practicar en casa.</p>
+
+            <h2>Duración</h2>
+            <p>Aproximadamente 2 horas. Perfecto para amantes del café que quieren llevar su experiencia al siguiente nivel.</p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2025 La Plantería. Jardín-Vivero y talleres artesanales.</p>
+    </footer>
+
+    <script>
+        document.querySelector('.nav-toggle').addEventListener('click', () => {
+            document.querySelector('.nav-links').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

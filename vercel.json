@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/talleres/jabones", "destination": "/talleres/jabones/" },
+    { "source": "/talleres/cafe", "destination": "/talleres/cafe/" },
+    { "source": "/talleres/velas-aromaticas", "destination": "/talleres/velas-aromaticas/" }
+  ]
+}

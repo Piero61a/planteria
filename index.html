@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Plantería | Jardín-Vivero y Talleres Artesanales</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <a href="/" class="logo"><img src="/images/logo.png" alt="La Plantería Jardín-Vivero"></a>
+            <ul class="nav-links">
+                <li><a href="/">Inicio</a></li>
+                <li><a href="#plantas">Plantas</a></li>
+                <li><a href="#talleres">Talleres</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Donde las plantas encuentran vida</h1>
+                <p class="hero-subtitle">Plantería, talleres artesanales y experiencias que conectan con la naturaleza</p>
+                <a href="#talleres" class="btn btn-primary">Descubre nuestros talleres</a>
+            </div>
+            <div class="hero-image-placeholder">
+                <span>Imagen principal</span>
+            </div>
+        </section>
+
+        <section id="plantas" class="section">
+            <h2 class="section-title">Nuestra Plantería</h2>
+            <p class="section-desc">Plantas de interior y exterior, cuidados con amor para que lleves un pedacito de naturaleza a tu hogar.</p>
+            <div class="plantas-grid">
+                <article class="card">
+                    <div class="card-image-placeholder"></div>
+                    <div class="card-content">
+                        <h3>Plantas de interior</h3>
+                        <p>Especies que purifican el aire y decoran tus espacios.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-image-placeholder"></div>
+                    <div class="card-content">
+                        <h3>Plantas de exterior</h3>
+                        <p>Jardines, balcones y terrazas llenos de vida.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-image-placeholder"></div>
+                    <div class="card-content">
+                        <h3>Suculentas y cactus</h3>
+                        <p>Resistentes y de bajo mantenimiento.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="talleres" class="section section-alt">
+            <h2 class="section-title">Talleres Artesanales</h2>
+            <p class="section-desc">Aprende a crear con tus manos. Experiencias únicas en un ambiente rodeado de plantas.</p>
+            <div class="talleres-grid">
+                <a href="talleres/cafe/" class="taller-card">
+                    <div class="taller-image-placeholder">☕</div>
+                    <h3>Taller de Café</h3>
+                    <p>Tostado, molido y preparación artesanal. Descubre el mundo del café de especialidad.</p>
+                    <span class="taller-link">Ver taller →</span>
+                </a>
+                <a href="talleres/velas-aromaticas/" class="taller-card">
+                    <div class="taller-image-placeholder">🕯️</div>
+                    <h3>Velas Aromáticas</h3>
+                    <p>Crea velas con cera natural y esencias que transforman cualquier espacio.</p>
+                    <span class="taller-link">Ver taller →</span>
+                </a>
+                <a href="talleres/jabones/" class="taller-card">
+                    <div class="taller-image-placeholder">🧼</div>
+                    <h3>Jabones Artesanales</h3>
+                    <p>Jabones naturales con ingredientes botánicos. Cuida tu piel y el planeta.</p>
+                    <span class="taller-link">Ver taller →</span>
+                </a>
+            </div>
+        </section>
+
+        <section id="contacto" class="section contact-section">
+            <h2 class="section-title">Visítanos</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p><strong>Dirección:</strong> [Tu dirección aquí]</p>
+                    <p><strong>Horario:</strong> [Tu horario aquí]</p>
+                    <p><strong>Teléfono:</strong> [Tu teléfono aquí]</p>
+                    <p><strong>Email:</strong> [Tu email aquí]</p>
+                </div>
+                <div class="contact-image-placeholder">
+                    <span>Mapa o foto del local</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2025 La Plantería. Jardín-Vivero y talleres artesanales.</p>
+    </footer>
+
+    <script>
+        document.querySelector('.nav-toggle').addEventListener('click', () => {
+            document.querySelector('.nav-links').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
